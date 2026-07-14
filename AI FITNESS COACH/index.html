@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Fitness Coach</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>🏋️ AI Fitness Coach</h1>
+
+        <input type="text" id="name" placeholder="Enter Name">
+        <input type="number" id="age" placeholder="Age">
+
+        <select id="gender">
+            <option>Select Gender</option>
+            <option>Male</option>
+            <option>Female</option>
+        </select>
+
+        <input type="number" id="height" placeholder="Height (cm)">
+        <input type="number" id="weight" placeholder="Weight (kg)">
+
+        <select id="goal">
+            <option>Stay Fit</option>
+            <option>Weight Loss</option>
+            <option>Weight Gain</option>
+            <option>Muscle Gain</option>
+        </select>
+
+        <button onclick="generatePlan()">Generate AI Plan</button>
+
+        <div id="result"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
